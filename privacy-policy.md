@@ -35,6 +35,6 @@ A DARK BOT a Discord platformon működik. A Discord saját adatkezelési szabá
 
 7. Kapcsolat
 
-Üzemeltető: [Üzemeltető neve]
+Üzemeltető:Jr_Shadowz
 
 Kapcsolat: goroglorenzo2012@gmail.com
